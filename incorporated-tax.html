@@ -1,114 +1,594 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Corporate Tax Filing Canada (T2) | Small Business Accounting | KoloTech</title>
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<style>
-body { font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:0; padding:0; background:#f0f8ff; color:#333;}
-header { background: linear-gradient(to right,#0077b6,#00b386); color:white; text-align:center; padding:50px 20px;}
-header img.logo { max-height:80px; margin-bottom:20px;}
-header h1 { font-size:2rem; margin-bottom:10px;}
-.container { max-width:900px; margin:auto; padding:20px; background:white; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.1);}
-h2 { color:#0077b6; margin-bottom:15px; font-size:1.5rem;}
-ul { list-style:none; padding-left:0;}
-ul li { margin-bottom:10px;}
-.btn { display:inline-block; margin-top:15px; padding:12px 25px; background:#0077b6; color:white; border-radius:5px; font-weight:bold; text-align:center;}
-.btn:hover { background:#005f86;}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#073b66">
+<meta name="description" content="KoloTech Tax Services provides T2 corporate tax return preparation and filing support for Canadian incorporated businesses.">
+<link rel="icon" href="/favicon.ico">
 <link rel="canonical" href="https://www.kolotech.ca/incorporated-tax.html">
-</head>
-<body>
-<!-- Sticky Navigation -->
-<nav class="sticky-nav">
-    <a href="index.html">Home</a>
-    <a href="personal-tax.html">Personal Tax</a>
-    <a href="self-employed-tax.html">Self-Employed Tax</a>
-    <a href="incorporated-tax.html">Incorporated (T2)</a>
-    <a href="intake-form.html">Intake Form</a>
-    <a href="contact.html">Contact Us</a>
-</nav>
+
+<title>Corporate Tax Filing Canada (T2) | KoloTech Tax Services</title>
+
+<style>
+:root {
+  --navy: #073b66;
+  --blue: #0878b9;
+  --teal: #00a982;
+  --ink: #183247;
+  --muted: #607487;
+  --line: #dce7ee;
+  --wash: #f3f8fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--wash);
+  color: var(--ink);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.65;
+}
+
+a:focus-visible {
+  outline: 3px solid #f5b942;
+  outline-offset: 3px;
+}
+
+/* Navigation */
+
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(7,59,102,.98);
+  box-shadow: 0 3px 18px rgba(0,0,0,.12);
+}
+
+.nav-inner {
+  max-width: 1160px;
+  margin: auto;
+  padding: 0 22px;
+  min-height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 24px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: white;
+  text-decoration: none;
+  font-size: .92rem;
+  font-weight: 650;
+  padding: 18px 0;
+  border-bottom: 3px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: #a9f1db;
+  border-color: var(--teal);
+}
+
+/* Hero */
+
+.hero {
+  color: white;
+  text-align: center;
+  padding: 70px 22px 90px;
+  background: linear-gradient(
+    120deg,
+    #073b66,
+    #0878b9 58%,
+    #00a982
+  );
+}
+
+.hero-inner {
+  max-width: 800px;
+  margin: auto;
+}
+
+.logo {
+  display: block;
+  max-width: 210px;
+  max-height: 76px;
+  width: auto;
+  object-fit: contain;
+  margin: 0 auto 20px;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 5px 13px;
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 30px;
+  color: #e0fff5;
+  font-size: .78rem;
+  font-weight: 750;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(2.15rem,5vw,3.55rem);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  margin: 0;
+}
+
+.hero p:last-child {
+  max-width: 650px;
+  margin: 18px auto 0;
+  color: rgba(255,255,255,.88);
+  font-size: 1.12rem;
+}
+
+/* Main content */
+
+main {
+  max-width: 1080px;
+  margin: -42px auto 0;
+  padding: 0 20px 70px;
+  position: relative;
+}
+
+.panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: clamp(25px,4vw,42px);
+  box-shadow: 0 18px 48px rgba(7,59,102,.10);
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 25px;
+  align-items: stretch;
+}
+
+h2 {
+  margin: 0 0 12px;
+  color: var(--navy);
+  font-size: 1.65rem;
+  line-height: 1.25;
+}
+
+.lead {
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* Services */
+
+.service-list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.service-list li {
+  position: relative;
+  padding: 13px 14px 13px 43px;
+  background: #f4f9fc;
+  border: 1px solid #e5eef3;
+  border-radius: 12px;
+}
+
+.service-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  color: #009875;
+  font-weight: 900;
+  font-size: 1.05rem;
+}
+
+/* Pricing */
+
+.price-card {
+  background: linear-gradient(145deg,#073b66,#0878b9);
+  color: white;
+  border-radius: 17px;
+  padding: 27px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.price-card .label {
+  margin: 0;
+  color: #cceee6;
+  font-size: .85rem;
+  font-weight: 750;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.price {
+  font-size: clamp(2.3rem,5vw,3rem);
+  font-weight: 800;
+  letter-spacing: -.04em;
+  line-height: 1.2;
+  margin: 8px 0;
+}
+
+.price-card p:last-child {
+  margin: 0;
+  color: rgba(255,255,255,.85);
+  font-size: .92rem;
+}
+
+/* Buttons */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border-radius: 11px;
+  background: var(--blue);
+  color: white;
+  text-decoration: none;
+  font-weight: 750;
+  box-shadow: 0 7px 18px rgba(8,120,185,.20);
+  transition: transform .2s, background .2s;
+}
+
+.btn:hover {
+  background: #05679e;
+  transform: translateY(-2px);
+}
+
+.btn.secondary {
+  background: #eaf4f8;
+  color: var(--navy);
+  box-shadow: none;
+  border: 1px solid #d7e7ef;
+}
+
+.btn.secondary:hover {
+  background: #dceef5;
+}
+
+/* Additional information */
+
+.details {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 14px;
+}
+
+.detail {
+  padding: 17px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fbfdfe;
+}
+
+.detail strong {
+  display: block;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.detail span {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.disclaimer {
+  margin: 22px 0 0;
+  padding: 15px 17px;
+  border-left: 4px solid var(--teal);
+  background: #f0f8f6;
+  border-radius: 0 10px 10px 0;
+  color: #496777;
+  font-size: .9rem;
+}
+
+/* Footer */
+
+footer {
+  background: #052f52;
+  color: rgba(255,255,255,.82);
+  text-align: center;
+  padding: 25px 20px;
+  font-size: .92rem;
+}
+
+footer p {
+  margin: 5px;
+}
+
+footer a {
+  color: #baf4e1;
+  text-decoration: none;
+}
+
+/* WhatsApp */
+
+.whatsapp {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 15;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #20bd5a;
+  color: white;
+  text-decoration: none;
+  font-size: 1.6rem;
+  box-shadow: 0 7px 22px rgba(0,0,0,.25);
+}
+
+.whatsapp:hover {
+  background: #159c47;
+}
+
+/* Responsive */
+
+@media(max-width:760px) {
+  .nav-inner {
+    justify-content: flex-start;
+    gap: 0 17px;
+    padding: 8px 17px;
+  }
+
+  .site-nav a {
+    padding: 8px 0;
+    font-size: .84rem;
+  }
+
+  .hero {
+    padding: 58px 18px 76px;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding-inline: 14px;
+  }
+}
+
+@media(max-width:520px) {
+  .service-list {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 23px 18px;
+  }
+
+  .actions .btn {
+    width: 100%;
+  }
+
+  .whatsapp {
+    right: 14px;
+    bottom: 14px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .btn {
+    transition: none;
+  }
+}
+</style>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "AccountingService",
-  "name": "Kolotech Tax Services",
-  "url": "https://www.kolotech.ca/[page-slug]",
+  "name": "KoloTech Tax Services",
+  "url": "https://www.kolotech.ca/incorporated-tax.html",
   "telephone": "+1-647-466-6762",
+  "email": "KoloTech.ca@gmail.com",
   "areaServed": "Canada",
-  "serviceType": "[Service Name]",
-  "priceRange": "$34.99"
+  "serviceType": "Corporate tax return preparation"
 }
 </script>
+</head>
 
-<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/16474666762" target="_blank" class="whatsapp-btn">💬</a>
+<body>
 
-<style>
-/* Sticky Navigation */
-.sticky-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    background: #00b386;
-    position: sticky;
-    top: 0;
-    z-index: 999;
-    padding: 12px 0;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-}
-.sticky-nav a {
-    color: white;
-    font-weight: bold;
-    margin: 5px 15px;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: opacity 0.3s;
-}
-.sticky-nav a:hover { opacity: 0.8; }
+<!-- Navigation -->
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html">Home</a>
+    <a href="personal-tax.html">Personal Tax</a>
+    <a href="self-employed-tax.html">Self-Employed Tax</a>
+    <a href="incorporated-tax.html" aria-current="page">Incorporated (T2)</a>
+    <a href="intake-form.html">Intake Form</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+</nav>
 
-/* WhatsApp Floating Button */
-.whatsapp-btn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #25D366;
-    color: white;
-    font-size: 24px;
-    padding: 15px 18px;
-    border-radius: 50%;
-    z-index: 1000;
-    text-decoration: none;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-    transition: transform 0.2s;
-}
-.whatsapp-btn:hover { transform: scale(1.1); }
-</style>
-<header>
-    <img src="https://KoloTech.ca/logo.png" alt="KoloTech Logo" class="logo">
-    <h1>Incorporated (T2) Tax Filing</h1>
-    <p>Professional corporate tax filing for Canadian businesses.</p>
+<!-- Hero -->
+<header class="hero">
+  <div class="hero-inner">
+
+    <img
+      src="https://KoloTech.ca/logo.png"
+      alt="KoloTech Tax Services logo"
+      class="logo"
+    >
+
+    <p class="eyebrow">For Canadian incorporated businesses</p>
+
+    <h1>Corporate tax filing, made simpler.</h1>
+
+    <p>
+      Get support preparing your corporation's T2 income tax return
+      and organizing the information needed for filing.
+    </p>
+
+  </div>
 </header>
 
-<div class="container">
-    <h2>Our T2 Services Include:</h2>
-    <ul>
-        <li>Prepare and file T2 corporate tax returns</li>
-        <li>Financial statements, income, and expenses</li>
-        <li>CRA business number reporting</li>
-        <li>Corporate deductions & credits</li>
-        <li>NETFILE submission to CRA</li>
-    </ul>
+<!-- Main content -->
+<main>
 
-    <p>Pricing: <strong>$299.99</strong></p>
+<section class="panel" aria-labelledby="services-title">
 
-    <a href="intake-form.html" class="btn">Start T2 Corporate Tax Filing</a>
-</div>
-<footer style="background:#0077b6; color:white; text-align:center; padding:20px 0; margin-top:30px;">
-    <p>&copy; 2026 KoloTech Tax Services | 
-    <a href="mailto:KoloTech.ca@gmail.com" style="color:white;">KoloTech.ca@gmail.com</a> | 647-466-6762</p>
+  <div class="intro-grid">
+
+    <div>
+
+      <h2 id="services-title">T2 Corporate Tax Services</h2>
+
+      <p class="lead">
+        KoloTech helps Canadian businesses navigate their annual
+        corporate tax filing with a clear, organized process.
+      </p>
+
+      <ul class="service-list">
+        <li>T2 corporate income tax return preparation</li>
+        <li>Review and organization of financial information</li>
+        <li>Income and expense reporting</li>
+        <li>Corporate deductions and eligible credits</li>
+        <li>Business number and corporate tax information</li>
+        <li>Electronic filing support, where eligible</li>
+      </ul>
+
+    </div>
+
+    <!-- Pricing -->
+    <aside class="price-card" aria-label="Service pricing">
+
+      <p class="label">Listed service price</p>
+
+      <p class="price">$299.99</p>
+
+      <p>
+        For T2 corporate tax filing. Final scope and any additional
+        work should be confirmed before service begins.
+      </p>
+
+    </aside>
+
+  </div>
+
+  <!-- Action buttons -->
+  <div class="actions">
+
+    <a class="btn" href="intake-form.html">
+      Start T2 Corporate Tax Filing
+      <span aria-hidden="true">→</span>
+    </a>
+
+    <a class="btn secondary" href="contact.html">
+      Ask a Question
+    </a>
+
+  </div>
+
+  <!-- Information cards -->
+  <div class="details">
+
+    <div class="detail">
+      <strong>Who it's for</strong>
+      <span>
+        Canadian businesses operating through a corporation.
+      </span>
+    </div>
+
+    <div class="detail">
+      <strong>What to prepare</strong>
+      <span>
+        Corporate financial records and relevant tax information.
+        We'll advise on next steps.
+      </span>
+    </div>
+
+    <div class="detail">
+      <strong>Need help first?</strong>
+      <span>
+        Contact us to discuss your corporation's filing needs.
+      </span>
+    </div>
+
+  </div>
+
+  <p class="disclaimer">
+    Please do not send your Social Insurance Number, banking details,
+    passwords, or tax documents through a general contact message.
+    Use the appropriate secure process when sharing sensitive
+    information. Filing eligibility and the exact service scope
+    should be confirmed with KoloTech.
+  </p>
+
+</section>
+
+</main>
+
+<!-- WhatsApp -->
+<a
+  class="whatsapp"
+  href="https://wa.me/16474666762"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with KoloTech on WhatsApp"
+>
+  ☏
+</a>
+
+<!-- Footer -->
+<footer>
+
+  <p>© 2026 KoloTech Tax Services</p>
+
+  <p>
+    <a href="mailto:KoloTech.ca@gmail.com">
+      KoloTech.ca@gmail.com
+    </a>
+    &nbsp;|&nbsp;
+    <a href="tel:+16474666762">
+      647-466-6762
+    </a>
+  </p>
+
 </footer>
+
 </body>
 </html>

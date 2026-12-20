@@ -1,126 +1,75 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-CA">
 <head>
-<meta charset="UTF-8">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<title>KoloTech Tax Services - Contact Us</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#073b66">
+<meta name="description" content="Contact KoloTech Tax Services by email, phone, WhatsApp, or contact form.">
+<link rel="icon" href="/favicon.ico">
+<title>Contact KoloTech Tax Services | Get in Touch</title>
 <style>
-body { font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:0; padding:0; background:#f0f8ff; color:#333;}
-header { background: linear-gradient(to right,#0077b6,#00b386); color:white; text-align:center; padding:50px 20px;}
-header img.logo { max-height:80px; margin-bottom:20px;}
-header h1 { font-size:2rem; margin-bottom:10px;}
-.container { max-width:900px; margin:auto; padding:20px; background:white; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.1);}
-h2 { color:#0077b6; margin-bottom:15px; font-size:1.5rem;}
-form label { display:block; margin-top:15px; font-weight:bold;}
-form input, form textarea { width:100%; padding:10px; margin-top:5px; border:1px solid #ccc; border-radius:5px; font-size:1rem;}
-form textarea { resize:vertical;}
-form button { background:#0077b6; color:white; padding:15px 30px; border:none; border-radius:8px; font-size:1.2rem; cursor:pointer; margin-top:10px;}
-form button:hover { background:#005f86;}
-footer { background:#0077b6; color:white; text-align:center; padding:20px 0;}
+:root{--navy:#073b66;--blue:#0878b9;--teal:#00a982;--ink:#183247;--muted:#607487;--line:#dce7ee;--wash:#f3f8fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",Tahoma,sans-serif}
+a{color:var(--blue)}a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #f5b942;outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:rgba(7,59,102,.98);box-shadow:0 3px 18px #0002}
+.nav-inner{max-width:1160px;margin:auto;padding:0 22px;min-height:64px;display:flex;justify-content:center;align-items:center;gap:8px 24px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:.92rem;font-weight:650;padding:18px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current=page]{color:#a9f1db;border-color:var(--teal)}
+.hero{color:white;text-align:center;padding:70px 22px 84px;background:linear-gradient(120deg,#073b66,#0878b9 58%,#00a982)}
+.hero-inner{max-width:760px;margin:auto}.logo{display:block;max-width:210px;max-height:76px;width:auto;margin:0 auto 20px;object-fit:contain}
+.eyebrow{display:inline-block;margin:0 0 12px;padding:5px 13px;border:1px solid #ffffff66;border-radius:30px;color:#e0fff5;font-size:.78rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.12;letter-spacing:-.03em;margin:0} .hero p:last-child{max-width:590px;margin:18px auto 0;color:#ffffffdf;font-size:1.1rem}
+main{max-width:1100px;margin:-38px auto 0;padding:0 20px 68px;position:relative}
+.layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(23px,4vw,38px);box-shadow:0 18px 48px #073b661a}
+h2{margin:0 0 8px;color:var(--navy);font-size:1.55rem}.intro{margin:0 0 24px;color:var(--muted)}
+.method{display:flex;gap:14px;padding:17px 0;border-top:1px solid var(--line)}.ico{flex:0 0 44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#e9f6f4;color:#008a70;font-size:1.2rem}
+.method strong{display:block;color:var(--navy)}.method a{text-decoration:none;overflow-wrap:anywhere}.method a:hover{text-decoration:underline}
+.note{margin:22px 0 0;padding:14px 16px;border-radius:12px;background:#f0f7fb;color:#526b7d;font-size:.9rem}
+form{display:grid;gap:17px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+label{display:block;margin-bottom:7px;color:#25465e;font-size:.92rem;font-weight:700}
+input,textarea{display:block;width:100%;border:1px solid #cbd9e3;border-radius:11px;background:#fbfdfe;color:var(--ink);font:inherit;padding:13px 14px}
+input:focus,textarea:focus{outline:none;border-color:var(--blue);background:white;box-shadow:0 0 0 4px #0878b91f}
+textarea{min-height:155px;resize:vertical}.hint,.privacy{color:var(--muted);font-size:.82rem}.hint{display:block;margin-top:6px}
+button{width:100%;border:0;border-radius:12px;padding:15px 22px;background:linear-gradient(100deg,var(--blue),#006c9e);color:white;font:inherit;font-weight:750;cursor:pointer;box-shadow:0 8px 20px #0878b933;transition:transform .2s}
+button:hover{transform:translateY(-2px)}.privacy{margin:0}.honeypot{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+footer{background:#052f52;color:#ffffffd1;text-align:center;padding:25px 20px;font-size:.92rem}footer p{margin:5px}footer a{color:#baf4e1;text-decoration:none}
+.whatsapp{position:fixed;right:20px;bottom:20px;z-index:8;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#20bd5a;color:white;text-decoration:none;font-size:1.6rem;box-shadow:0 7px 22px #0004}
+@media(max-width:760px){.nav-inner{justify-content:flex-start;gap:0 17px;padding:8px 17px}nav a{padding:8px 0;font-size:.84rem}.layout{grid-template-columns:1fr}.hero{padding:58px 18px 75px}main{padding-inline:14px}}
+@media(max-width:520px){.fields{grid-template-columns:1fr;gap:17px}.panel{padding:22px 18px}.whatsapp{right:14px;bottom:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AccountingService","name":"KoloTech Tax Services","url":"https://www.kolotech.ca/contact.html","telephone":"+1-647-466-6762","email":"KoloTech.ca@gmail.com","areaServed":"Canada","serviceType":"Tax preparation and tax services"}
+</script>
 </head>
 <body>
-<!-- Sticky Navigation -->
-<nav class="sticky-nav">
-    <a href="index.html">Home</a>
-    <a href="personal-tax.html">Personal Tax</a>
-    <a href="self-employed-tax.html">Self-Employed Tax</a>
-    <a href="incorporated-tax.html">Incorporated (T2)</a>
-    <a href="intake-form.html">Intake Form</a>
-    <a href="contact.html">Contact Us</a>
-</nav>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "AccountingService",
-  "name": "Kolotech Tax Services",
-  "url": "https://www.kolotech.ca/[page-slug]",
-  "telephone": "+1-647-466-6762",
-  "areaServed": "Canada",
-  "serviceType": "[Service Name]",
-  "priceRange": "$34.99"
-}
-</script>
-
-<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/16474666762" target="_blank" class="whatsapp-btn">💬</a>
-
-<style>
-/* Sticky Navigation */
-.sticky-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    background: #00b386;
-    position: sticky;
-    top: 0;
-    z-index: 999;
-    padding: 12px 0;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-}
-.sticky-nav a {
-    color: white;
-    font-weight: bold;
-    margin: 5px 15px;
-    font-size: 1rem;
-    text-decoration: none;
-    transition: opacity 0.3s;
-}
-.sticky-nav a:hover { opacity: 0.8; }
-
-/* WhatsApp Floating Button */
-.whatsapp-btn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #25D366;
-    color: white;
-    font-size: 24px;
-    padding: 15px 18px;
-    border-radius: 50%;
-    z-index: 1000;
-    text-decoration: none;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-    transition: transform 0.2s;
-}
-.whatsapp-btn:hover { transform: scale(1.1); }
-</style>
-<header>
-    <img src="https://KoloTech.ca/logo.png" alt="KoloTech Logo" class="logo">
-    <h1>Contact KoloTech Tax Services</h1>
-    <p>Have questions? Get in touch with us!</p>
-</header>
-
-<div class="container">
-    <form action="https://formspree.io/f/your_form_id_here" method="POST">
-        <h2>Contact Form</h2>
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name" required>
-
-        <label for="email">Email Address</label>
-        <input type="email" id="email" name="_replyto" required>
-
-        <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" name="phone">
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-
-        <button type="submit">Send Message</button>
-    </form>
-
-    <p style="margin-top:20px;">
-        Or reach us directly via email: <a href="mailto:KoloTech.ca@gmail.com">KoloTech.ca@gmail.com</a> <br>
-        Phone: 647-466-6762 <br>
-        WhatsApp: <a href="https://wa.me/16474666762" target="_blank">Chat Now</a>
-    </p>
-</div>
-
-<footer style="background:#0077b6; color:white; text-align:center; padding:20px 0; margin-top:30px;">
-    <p>&copy; 2026 KoloTech Tax Services | 
-    <a href="mailto:KoloTech.ca@gmail.com" style="color:white;">KoloTech.ca@gmail.com</a> | 647-466-6762</p>
-</footer>
-</body>
-</html>
+<nav aria-label="Main navigation"><div class="nav-inner">
+<a href="index.html">Home</a><a href="personal-tax.html">Personal Tax</a><a href="self-employed-tax.html">Self-Employed Tax</a><a href="incorporated-tax.html">Incorporated (T2)</a><a href="intake-form.html">Intake Form</a><a href="contact.html" aria-current="page">Contact Us</a>
+</div></nav>
+<header class="hero"><div class="hero-inner">
+<img class="logo" src="https://KoloTech.ca/logo.png" alt="KoloTech Tax Services logo">
+<p class="eyebrow">We're here to help</p><h1>Let's talk about your tax needs.</h1>
+<p>Have a question or need help choosing the right service? Send us a message or contact KoloTech directly.</p>
+</div></header>
+<main><div class="layout">
+<section class="panel" aria-labelledby="details-title"><h2 id="details-title">Get in touch</h2><p class="intro">Choose the contact method that works best for you.</p>
+<div class="method"><span class="ico" aria-hidden="true">✉</span><div><strong>Email</strong><a href="mailto:KoloTech.ca@gmail.com">KoloTech.ca@gmail.com</a></div></div>
+<div class="method"><span class="ico" aria-hidden="true">☎</span><div><strong>Phone</strong><a href="tel:+16474666762">647-466-6762</a></div></div>
+<div class="method"><span class="ico" aria-hidden="true">◉</span><div><strong>WhatsApp</strong><a href="https://wa.me/16474666762" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a></div></div>
+<p class="note">For your privacy, please don't include your Social Insurance Number, banking details, passwords, or tax documents in this general contact form. We can guide you to an appropriate secure process.</p>
+</section>
+<section class="panel" aria-labelledby="form-title"><h2 id="form-title">Send us a message</h2><p class="intro">Fill in the details below and we'll get back to you.</p>
+<form action="https://formspree.io/f/your_form_id_here" method="POST">
+<div class="fields"><div><label for="name">Full name *</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" required></div>
+<div><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div></div>
+<div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
+<div><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="How can we help?"></div>
+<div><label for="message">Your message *</label><textarea id="message" name="message" rows="6" placeholder="Tell us briefly what you need help with..." required></textarea><span class="hint">Please keep sensitive personal and financial information out of this message.</span></div>
+<div class="honeypot" aria-hidden="true"><label for="_gotcha">Leave this field empty</label><input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+<button type="submit">Send message&nbsp; →</button><p class="privacy">By submitting, you agree that KoloTech may use the contact details you provide to respond to your inquiry.</p>
+</form></section>
+</div></main>
+<a class="whatsapp" href="https://wa.me/16474666762" target="_blank" rel="noopener noreferrer" aria-label="Chat with KoloTech on WhatsApp">☏</a>
+<footer><p>© 2026 KoloTech Tax Services</p><p><a href="mailto:KoloTech.ca@gmail.com">KoloTech.ca@gmail.com</a> &nbsp;|&nbsp; <a href="tel:+16474666762">647-466-6762</a></p></footer>
+</body></html>
