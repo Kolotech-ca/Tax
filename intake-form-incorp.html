@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#075eaa">
+  <meta name="description" content="Begin your KoloTech Canadian corporate tax filing intake online. Provide your corporation, fiscal year, shareholder and business information to get started.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://www.kolotech.ca/corporate-tax-intake.html">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <title>Corporate Tax Intake Form | KoloTech Canada</title>
+  <style>
+    :root{--navy:#08345d;--blue:#0877c9;--green:#08a879;--green-dark:#087d5c;--ink:#172b3b;--muted:#627789;--pale:#f2f9fc;--line:#dce9ef;--white:#fff;--shadow:0 18px 48px rgba(8,52,93,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--pale);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+    .topbar{background:var(--navy);color:#eaf7ff;font-size:.88rem}.topbar .wrap{display:flex;justify-content:space-between;gap:15px;padding:8px 0}.topbar a{color:white;text-decoration:none}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav-inner{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.35rem Manrope,sans-serif;color:var(--navy)}
+    .brand-mark{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(140deg,var(--blue),var(--green))}
+    .nav-links{display:flex;align-items:center;gap:20px}.nav-links a{text-decoration:none;font-weight:700;font-size:.9rem;color:#34536a}.nav-links a:hover{color:var(--green-dark)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:11px;text-decoration:none;font-weight:800;border:0;cursor:pointer;transition:.2s}
+    .btn-primary{background:linear-gradient(120deg,var(--blue),var(--green));color:#fff}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 9px 22px #0877c933}
+    .hero{background:linear-gradient(120deg,#073d70,#0879b9 58%,#079b78);color:white;padding:55px 0 78px}
+    .hero .wrap{max-width:850px;text-align:center}.eyebrow{display:inline-block;padding:6px 12px;border:1px solid #ffffff55;border-radius:99px;background:#ffffff12;font-size:.8rem;font-weight:800}
+    h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.2;letter-spacing:-.45px}
+    h1{font-size:clamp(2rem,4.5vw,3.25rem);margin:15px 0 10px}.hero p{color:#e5f5ff;margin:0 auto;max-width:700px}
+    .hero-points{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin-top:22px;font-size:.88rem;font-weight:700;color:#e6fff6}
+    .hero-points span:before{content:"✓";color:#79f0c5;margin-right:7px}
+    .main{padding:0 0 65px;margin-top:-34px;position:relative;z-index:1}
+    .form-shell{max-width:900px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
+    .form-intro{padding:28px 34px 22px;border-bottom:1px solid var(--line)}
+    .form-intro h2{font-size:1.35rem;color:var(--navy);margin:0 0 7px}.form-intro p{margin:0;color:var(--muted)}
+    .progress-wrap{padding:18px 34px 0}.progress-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.83rem;font-weight:700}
+    .progress-track{height:7px;background:#e8f0f4;border-radius:99px;overflow:hidden;margin-top:9px}.progress-bar{height:100%;width:16.666%;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:99px;transition:width .25s}
+    form{padding:26px 34px 34px}
+    .form-section{padding:25px 0;border-bottom:1px solid var(--line)}.form-section:first-child{padding-top:10px}
+    .section-heading{display:flex;align-items:flex-start;gap:13px;margin-bottom:18px}
+    .section-icon{width:42px;height:42px;flex:0 0 42px;border-radius:13px;display:grid;place-items:center;background:#e8f7f2;font-size:1.2rem}
+    .section-heading h3{margin:0 0 4px;color:var(--navy);font-size:1.15rem}.section-heading p{margin:0;color:var(--muted);font-size:.9rem}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+    .field{min-width:0}.field.full{grid-column:1/-1}
+    label{display:block;font-weight:700;color:#29465c;font-size:.91rem;margin-bottom:6px}
+    .optional{font-weight:500;color:#8193a1;font-size:.8rem}
+    input,select,textarea{width:100%;min-height:48px;border:1px solid #cbdce5;border-radius:10px;background:#fff;padding:11px 13px;font:500 1rem "DM Sans",sans-serif;color:var(--ink);outline:none;transition:border .15s,box-shadow .15s}
+    textarea{min-height:82px;resize:vertical}
+    input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #0877c91b}
+    input:invalid:not(:placeholder-shown){border-color:#d66b6b}
+    .hint{font-size:.8rem;color:var(--muted);margin:6px 0 0}
+    .notice{display:flex;gap:12px;padding:16px;border:1px solid #cfe9df;background:#f0fbf6;border-radius:13px;color:#315c4d;font-size:.88rem;margin:22px 0}
+    .notice strong{display:block;color:#176a50;margin-bottom:2px}
+    .consent{display:flex;align-items:flex-start;gap:11px;padding:18px;background:#f7fafc;border:1px solid var(--line);border-radius:13px;margin-top:22px}
+    .consent input{width:19px;min-height:19px;height:19px;flex:0 0 19px;margin:3px 0 0;accent-color:var(--green)}
+    .consent label{font-weight:500;margin:0;color:#526a7b;font-size:.88rem}
+    .form-actions{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:24px}
+    .submit-btn{min-width:210px;font-size:1rem;padding:14px 22px}
+    .form-status{display:none;padding:14px 16px;border-radius:12px;margin-top:18px;font-weight:600;font-size:.92rem}
+    .form-status.success{display:block;background:#eaf9f1;border:1px solid #bce8d0;color:#176a50}
+    .form-status.error{display:block;background:#fff1f1;border:1px solid #f0caca;color:#9a3030}
+    .side-help{max-width:900px;margin:20px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .help-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px 19px}
+    .help-card strong{display:block;color:var(--navy);margin-bottom:3px}.help-card p{margin:0;color:var(--muted);font-size:.88rem}.help-card a{color:var(--blue);font-weight:800;text-decoration:none}
+    footer{background:#062c4d;color:#d8eaf4;padding:27px 0;text-align:center;font-size:.88rem}footer a{color:white;text-decoration:none}
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:15;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#20bd68;color:white;text-decoration:none;font-size:1.5rem;box-shadow:0 8px 25px #0003}
+    .mobile-menu{display:none}
+    @media(max-width:720px){.nav-inner{height:64px}.nav-links{gap:10px}.nav-links a{font-size:.78rem}.nav-inner>.btn{display:none}.hero{padding:43px 0 65px}.main{margin-top:-28px}.form-intro{padding:23px 21px 18px}.progress-wrap{padding:17px 21px 0}form{padding:20px 21px 26px}.grid{gap:13px}.side-help{grid-template-columns:1fr}}
+    @media(max-width:520px){.wrap{width:calc(100% - 26px)}.topbar .wrap{justify-content:center}.topbar .contact-extra{display:none}.nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;padding:14px 22px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.nav-links.show{display:flex}.nav-links a{font-size:.95rem;padding:6px 0}.mobile-menu{display:block;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 11px;font-size:1.1rem}.hero-points{gap:8px 14px;font-size:.8rem}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-actions{align-items:stretch;flex-direction:column-reverse}.submit-btn{width:100%}.form-actions .btn{width:100%}.whatsapp{bottom:16px;right:14px}.form-section{padding:21px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"AccountingService","name":"KoloTech","url":"https://www.kolotech.ca/","telephone":"+1-647-466-6762","email":"kolotech.ca@gmail.com","areaServed":{"@type":"Country","name":"Canada"},"serviceType":"Corporate tax preparation"}
+  </script>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Canadian tax support, made straightforward</span><span class="contact-extra"><a href="mailto:kolotech.ca@gmail.com">kolotech.ca@gmail.com</a> &nbsp;·&nbsp; <a href="tel:+16474666762">647-466-6762</a></span></div></div>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html"><span class="brand-mark">K</span><span>KoloTech</span></a>
+      <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="personal-tax.html">Personal Tax</a><a href="self-employed-tax.html">Self-Employed</a><a href="incorporated-tax.html">Corporate Tax</a><a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="payment.html">Pay Invoice →</a>
+      <button class="mobile-menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">🇨🇦 KoloTech · Corporate tax intake</span>
+      <h1>Let’s get your corporate tax filing started.</h1>
+      <p>Tell us about your corporation, fiscal year and business activities. We’ll review your information and follow up with the next steps for your Canadian T2 corporate tax return.</p>
+      <div class="hero-points"><span>Simple online intake</span><span>Clear next steps</span><span>Canada-wide service</span></div>
+    </div>
+  </section>
+
+  <main class="main">
+    <div class="wrap">
+      <div class="form-shell">
+        <div class="form-intro">
+          <h2>Corporate Tax Filing Intake Form</h2>
+          <p>Fields marked with * are required. Complete the optional sections where they apply to your corporation.</p>
+        </div>
+        <div class="progress-wrap" aria-label="Form completion guide">
+          <div class="progress-meta"><span>Form sections</span><span id="progress-label">Section 1 of 6</span></div>
+          <div class="progress-track"><div class="progress-bar" id="progress-bar"></div></div>
+        </div>
+
+        <form id="intake-form" action="https://formspree.io/f/mnjgaolq" method="POST" accept-charset="UTF-8">
+          <input type="hidden" name="_subject" value="New KoloTech Corporate Tax Filing Intake">
+          <div style="position:absolute;left:-5000px" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+
+          <section class="form-section" data-section="1">
+            <div class="section-heading"><span class="section-icon">🏢</span><div><h3>Corporation information</h3><p>Provide the legal and registration details of the business.</p></div></div>
+            <div class="grid">
+              <div class="field full"><label for="corp_legal_name">Legal corporation name *</label><input type="text" id="corp_legal_name" name="corp_legal_name" autocomplete="organization" required></div>
+              <div class="field"><label for="corp_operating_name">Operating / trade name <span class="optional">(if different)</span></label><input type="text" id="corp_operating_name" name="corp_operating_name"></div>
+              <div class="field"><label for="business_number">CRA Business Number (BN) <span class="optional">(if known)</span></label><input type="text" id="business_number" name="business_number" placeholder="e.g. 123456789"></div>
+              <div class="field"><label for="incorporation_date">Date of incorporation *</label><input type="date" id="incorporation_date" name="incorporation_date" required></div>
+              <div class="field"><label for="incorporation_jurisdiction">Place of incorporation *</label><select id="incorporation_jurisdiction" name="incorporation_jurisdiction" required><option value="">Please select</option><option>Federal</option><option>Ontario</option><option>Alberta</option><option>British Columbia</option><option>Manitoba</option><option>New Brunswick</option><option>Newfoundland and Labrador</option><option>Nova Scotia</option><option>Prince Edward Island</option><option>Quebec</option><option>Saskatchewan</option><option>Northwest Territories</option><option>Nunavut</option><option>Yukon</option><option>Outside Canada</option></select></div>
+              <div class="field"><label for="corp_type">Corporation type *</label><select id="corp_type" name="corp_type" required><option value="">Please select</option><option>Canadian-controlled private corporation (CCPC)</option><option>Other private corporation</option><option>Public corporation</option><option>Non-resident-owned corporation</option><option>Non-profit corporation</option><option>Other / Not sure</option></select></div>
+              <div class="field"><label for="corp_website">Business website <span class="optional">(optional)</span></label><input type="url" id="corp_website" name="corp_website" placeholder="https://"></div>
+              <div class="field full"><label for="corp_address">Registered / business address *</label><textarea id="corp_address" name="corp_address" rows="2" placeholder="Street address, city, province and postal code" required></textarea></div>
+              <div class="field"><label for="corp_province">Province or territory of main operations *</label><select id="corp_province" name="corp_province" required><option value="">Please select</option><option>Alberta</option><option>British Columbia</option><option>Manitoba</option><option>New Brunswick</option><option>Newfoundland and Labrador</option><option>Nova Scotia</option><option>Ontario</option><option>Prince Edward Island</option><option>Quebec</option><option>Saskatchewan</option><option>Northwest Territories</option><option>Nunavut</option><option>Yukon</option><option>Multiple provinces / territories</option><option>Outside Canada</option></select></div>
+              <div class="field"><label for="business_industry">Industry / business activity *</label><input type="text" id="business_industry" name="business_industry" placeholder="e.g. Consulting, construction, retail" required></div>
+            </div>
+          </section>
+
+          <section class="form-section" data-section="2">
+            <div class="section-heading"><span class="section-icon">📅</span><div><h3>Fiscal year and filing history</h3><p>Tell us which tax year you need prepared and about previous filings.</p></div></div>
+            <div class="grid">
+              <div class="field"><label for="fiscal_start">Fiscal year start date *</label><input type="date" id="fiscal_start" name="fiscal_start" required></div>
+              <div class="field"><label for="fiscal_end">Fiscal year-end date *</label><input type="date" id="fiscal_end" name="fiscal_end" required></div>
+              <div class="field"><label for="first_tax_year">Is this the corporation’s first tax return? *</label><select id="first_tax_year" name="first_tax_year" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field"><label for="previous_filing">Were prior T2 returns filed? *</label><select id="previous_filing" name="previous_filing" required><option value="">Please select</option><option>Yes, all prior years</option><option>Some prior years</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field"><label for="last_filed_year">Last tax year filed <span class="optional">(if known)</span></label><input type="text" id="last_filed_year" name="last_filed_year" placeholder="e.g. 2024"></div>
+              <div class="field"><label for="cra_account">Can you access CRA My Business Account? *</label><select id="cra_account" name="cra_account" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Need assistance / not sure</option></select></div>
+              <div class="field full"><label for="filing_notes">Outstanding tax years, CRA notices or filing concerns <span class="optional">(optional)</span></label><textarea id="filing_notes" name="filing_notes" placeholder="List any unfiled years, notices, deadlines or other concerns. Do not include passwords or access codes."></textarea></div>
+            </div>
+          </section>
+
+          <section class="form-section" data-section="3">
+            <div class="section-heading"><span class="section-icon">👤</span><div><h3>Primary contact</h3><p>Who should KoloTech contact about this corporate tax engagement?</p></div></div>
+            <div class="grid">
+              <div class="field"><label for="contact_first_name">First name *</label><input type="text" id="contact_first_name" name="contact_first_name" autocomplete="given-name" required></div>
+              <div class="field"><label for="contact_last_name">Last name *</label><input type="text" id="contact_last_name" name="contact_last_name" autocomplete="family-name" required></div>
+              <div class="field"><label for="contact_title">Position / title *</label><input type="text" id="contact_title" name="contact_title" placeholder="e.g. Director, Owner, Office Manager" required></div>
+              <div class="field"><label for="contact_phone">Phone number *</label><input type="tel" id="contact_phone" name="contact_phone" autocomplete="tel" placeholder="e.g. 647-555-0123" required></div>
+              <div class="field full"><label for="contact_email">Email address *</label><input type="email" id="contact_email" name="contact_email" autocomplete="email" placeholder="you@example.com" required></div>
+              <div class="field"><label for="contact_authority">Are you authorized to communicate on behalf of the corporation? *</label><select id="contact_authority" name="contact_authority" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Authorization can be arranged</option></select></div>
+              <div class="field"><label for="preferred_contact">Preferred contact method</label><select id="preferred_contact" name="preferred_contact"><option value="">Please select</option><option>Email</option><option>Phone</option><option>WhatsApp</option></select></div>
+            </div>
+          </section>
+
+          <section class="form-section" data-section="4">
+            <div class="section-heading"><span class="section-icon">🤝</span><div><h3>Shareholders and ownership</h3><p>Provide a high-level overview of the corporation’s ownership structure.</p></div></div>
+            <div class="grid">
+              <div class="field"><label for="shareholder_count">Number of shareholders *</label><select id="shareholder_count" name="shareholder_count" required><option value="">Please select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5 or more</option><option>Not sure</option></select></div>
+              <div class="field"><label for="shareholder_residency">Are all shareholders Canadian residents for tax purposes? *</label><select id="shareholder_residency" name="shareholder_residency" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Mixed / not sure</option></select></div>
+              <div class="field"><label for="related_corporations">Does the corporation own, control or have an association with other corporations? *</label><select id="related_corporations" name="related_corporations" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field"><label for="shareholder_changes">Were there shareholder or ownership changes during the fiscal year? *</label><select id="shareholder_changes" name="shareholder_changes" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field full"><label for="shareholder_summary">Shareholder names, ownership percentages and relevant details <span class="optional">(optional)</span></label><textarea id="shareholder_summary" name="shareholder_summary" placeholder="You may provide a high-level summary here. Detailed ownership records can be shared later through an approved secure channel."></textarea></div>
+              <div class="field full"><label for="shareholder_transactions">Transactions with shareholders or directors <span class="optional">(optional)</span></label><textarea id="shareholder_transactions" name="shareholder_transactions" placeholder="For example: shareholder loans, repayments, personal expenses paid by the corporation, or amounts owed to directors."></textarea></div>
+            </div>
+          </section>
+
+          <section class="form-section" data-section="5">
+            <div class="section-heading"><span class="section-icon">💼</span><div><h3>Business operations and financial activity</h3><p>These questions help us understand the corporation’s activity during the fiscal year.</p></div></div>
+            <div class="grid">
+              <div class="field"><label for="business_active">Did the corporation carry on business during the fiscal year? *</label><select id="business_active" name="business_active" required><option value="">Please select</option><option>Yes</option><option>No — dormant / inactive</option><option>Recently started operations</option></select></div>
+              <div class="field"><label for="revenue_range">Approximate annual gross revenue *</label><select id="revenue_range" name="revenue_range" required><option value="">Please select</option><option>$0 — no revenue</option><option>Under $30,000</option><option>$30,000 – $100,000</option><option>$100,001 – $250,000</option><option>$250,001 – $500,000</option><option>$500,001 – $1 million</option><option>Over $1 million</option><option>Not sure</option></select></div>
+              <div class="field"><label for="accounting_method">How are your books maintained? *</label><select id="accounting_method" name="accounting_method" required><option value="">Please select</option><option>QuickBooks Online</option><option>QuickBooks Desktop</option><option>Excel / spreadsheets</option><option>Accounting software (other)</option><option>Bookkeeper / accountant maintains records</option><option>Records not yet organized</option></select></div>
+              <div class="field"><label for="financial_statements">Are year-end financial statements available? *</label><select id="financial_statements" name="financial_statements" required><option value="">Please select</option><option>Yes, completed</option><option>In progress</option><option>No</option><option>Not sure what is required</option></select></div>
+              <div class="field"><label for="gst_hst">Is the corporation registered for GST/HST? *</label><select id="gst_hst" name="gst_hst" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Registration pending</option><option>Not sure</option></select></div>
+              <div class="field"><label for="gst_hst_filing">Are GST/HST returns up to date? <span class="optional">(if registered)</span></label><select id="gst_hst_filing" name="gst_hst_filing"><option value="">Please select</option><option>Yes</option><option>No</option><option>Some periods outstanding</option><option>Not applicable</option><option>Not sure</option></select></div>
+              <div class="field"><label for="payroll">Does the corporation have employees or a payroll account? *</label><select id="payroll" name="payroll" required><option value="">Please select</option><option>Yes, employees and payroll</option><option>Owner / director payroll only</option><option>No payroll</option><option>Not sure</option></select></div>
+              <div class="field"><label for="contractors">Did the corporation pay independent contractors or subcontractors? *</label><select id="contractors" name="contractors" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field"><label for="dividends">Were dividends paid or declared during the year? *</label><select id="dividends" name="dividends" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field"><label for="capital_assets">Did the corporation purchase or sell major assets? *</label><select id="capital_assets" name="capital_assets" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field"><label for="business_loans">Did the corporation have business loans or financing? *</label><select id="business_loans" name="business_loans" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field"><label for="foreign_activity">Did the corporation have foreign income, foreign assets or transactions outside Canada? *</label><select id="foreign_activity" name="foreign_activity" required><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div>
+              <div class="field full"><label for="operations_notes">Additional business or financial information <span class="optional">(optional)</span></label><textarea id="operations_notes" name="operations_notes" placeholder="Mention unusual transactions, grants, investments, inventory, vehicle expenses, business changes or other relevant details."></textarea></div>
+            </div>
+          </section>
+
+          <section class="form-section" data-section="6">
+            <div class="section-heading"><span class="section-icon">📂</span><div><h3>Records, services and next steps</h3><p>Let us know what records are available and what assistance you need.</p></div></div>
+            <div class="grid">
+              <div class="field"><label for="records_available">Which records are currently available? *</label><select id="records_available" name="records_available" required><option value="">Please select</option><option>Bank statements and bookkeeping records</option><option>Profit and loss and balance sheet</option><option>Financial statements and general ledger</option><option>Most records are available</option><option>Records are incomplete / need help organizing</option></select></div>
+              <div class="field"><label for="service_needed">What service are you looking for? *</label><select id="service_needed" name="service_needed" required><option value="">Please select</option><option>T2 corporate tax return preparation</option><option>Overdue / prior-year corporate tax returns</option><option>Corporate tax filing and bookkeeping support</option><option>Corporate tax filing and year-end financial statements</option><option>Tax filing review / second opinion</option><option>Not sure — please advise</option></select></div>
+              <div class="field"><label for="target_deadline">Preferred completion date <span class="optional">(optional)</span></label><input type="date" id="target_deadline" name="target_deadline"></div>
+              <div class="field"><label for="referral_source">How did you hear about KoloTech? <span class="optional">(optional)</span></label><select id="referral_source" name="referral_source"><option value="">Please select</option><option>Google search</option><option>Referral</option><option>Social media</option><option>Existing KoloTech client</option><option>Other</option></select></div>
+              <div class="field full"><label for="additional_comments">Anything else we should know? <span class="optional">(optional)</span></label><textarea id="additional_comments" name="additional_comments" placeholder="Share any questions or context that will help us understand your corporate tax filing needs."></textarea></div>
+            </div>
+          </section>
+
+          <div class="notice"><span>🔒</span><div><strong>Please protect your sensitive business information</strong>Do not enter any Social Insurance Numbers, personal tax identifiers, banking details, passwords, CRA sign-in credentials or access codes in this form. Do not attach financial statements, ledgers or tax documents by ordinary email. KoloTech will provide instructions for an approved secure document-submission method after reviewing your enquiry.</div></div>
+          <div class="consent"><input type="checkbox" id="consent" name="privacy_acknowledgement" value="acknowledged" required><label for="consent">I confirm that the information I have provided is accurate to the best of my knowledge, that I am authorized to submit this enquiry on behalf of the corporation, and that I agree KoloTech may contact me about this corporate tax-service enquiry. I understand that submitting this form does not itself authorize a tax return to be prepared or filed. *</label></div>
+          <div class="form-actions">
+            <a class="btn" style="background:#eef5f8;color:var(--navy)" href="index.html">← Back to Home</a>
+            <button class="btn btn-primary submit-btn" id="submit-button" type="submit">Submit Intake Form&nbsp; →</button>
+          </div>
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="side-help">
+        <div class="help-card"><strong>Need help completing the form?</strong><p>Email <a href="mailto:kolotech.ca@gmail.com">kolotech.ca@gmail.com</a> or call <a href="tel:+16474666762">647-466-6762</a>.</p></div>
+        <div class="help-card"><strong>Have an invoice to pay?</strong><p>Visit the <a href="payment.html">KoloTech payment page</a> when you are ready.</p></div>
+      </div>
+    </div>
+  </main>
+
+  <footer><div class="wrap">© <span id="year"></span> KoloTech Tax Services &nbsp;·&nbsp; <a href="mailto:kolotech.ca@gmail.com">kolotech.ca@gmail.com</a> &nbsp;·&nbsp; <a href="tel:+16474666762">647-466-6762</a></div></footer>
+  <a class="whatsapp" href="https://wa.me/16474666762" target="_blank" rel="noopener noreferrer" aria-label="Contact KoloTech on WhatsApp">✆</a>
+
+  <script>
+    const menuButton = document.querySelector('.mobile-menu');
+    const nav = document.getElementById('site-nav');
+    menuButton.addEventListener('click', () => {
+      const open = nav.classList.toggle('show');
+      menuButton.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      nav.classList.remove('show');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Progress indicator based on the form section currently in view.
+    const sections = [...document.querySelectorAll('.form-section')];
+    const progressBar = document.getElementById('progress-bar');
+    const progressLabel = document.getElementById('progress-label');
+    const updateProgress = () => {
+      const marker = window.scrollY + window.innerHeight * 0.42;
+      let active = 0;
+      sections.forEach((section, i) => {
+        if (section.getBoundingClientRect().top + window.scrollY <= marker) active = i;
+      });
+      progressBar.style.width = `${((active + 1) / sections.length) * 100}%`;
+      progressLabel.textContent = `Section ${active + 1} of ${sections.length}`;
+    };
+    window.addEventListener('scroll', updateProgress, {passive:true});
+    updateProgress();
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('intake-form');
+    const submitButton = document.getElementById('submit-button');
+    const statusBox = document.getElementById('form-status');
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      statusBox.className = 'form-status';
+      statusBox.textContent = '';
+      if (!form.reportValidity()) return;
+      const start = document.getElementById('fiscal_start').value;
+      const end = document.getElementById('fiscal_end').value;
+      if (start && end && new Date(end + 'T00:00:00') < new Date(start + 'T00:00:00')) {
+        statusBox.className = 'form-status error';
+        statusBox.textContent = 'Please check the fiscal year dates. The fiscal year-end must be on or after the fiscal year start date.';
+        document.getElementById('fiscal_end').focus();
+        return;
+      }
+      submitButton.disabled = true;
+      submitButton.textContent = 'Submitting…';
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: {'Accept':'application/json'}
+        });
+        if (response.ok) {
+          statusBox.className = 'form-status success';
+          statusBox.textContent = 'Thank you. Your corporate tax intake form has been submitted. KoloTech will follow up using the contact details you provided.';
+          form.reset();
+          progressBar.style.width = '16.666%';
+          progressLabel.textContent = 'Section 1 of 6';
+          statusBox.scrollIntoView({behavior:'smooth',block:'center'});
+        } else {
+          let message = 'We could not submit your form. Please try again or contact KoloTech directly.';
+          try {
+            const data = await response.json();
+            if (data && data.errors) message = data.errors.map(error => error.message).join(' ');
+          } catch (_) {}
+          statusBox.className = 'form-status error';
+          statusBox.textContent = message;
+        }
+      } catch (_) {
+        statusBox.className = 'form-status error';
+        statusBox.textContent = 'A connection problem prevented submission. Please check your internet connection and try again, or contact KoloTech.';
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = 'Submit Intake Form →';
+      }
+    });
+  </script>
+</body>
+</html>
